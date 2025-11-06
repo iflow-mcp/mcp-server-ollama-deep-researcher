@@ -82,3 +82,23 @@ pids/
 
 # LangSmith
 .langchain/
+level.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+wheels/
+MANIFEST
+*.tar.gz
+.cache/
+.parcel-cache/
+.next/
+out/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+*_request_body.json
+api_id.txt
+logo_prompt.txt

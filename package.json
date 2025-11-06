@@ -1,7 +1,10 @@
 {
-  "name": "ollama-deep-researcher-mcp",
+  "name": "@iflow-mcp/mcp-server-ollama-deep-researcher",
   "version": "1.0.0",
   "type": "module",
+  "bin": {
+    "mcp-server-ollama-deep-researcher": "build/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js"
